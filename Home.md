@@ -12,4 +12,4 @@ ACCOUNTS
 The app uses account permission to access google account. This permission is used to access google drive in order to save and retrieve notes database.
 
 WRITE TO STORAGE
-The permission gives app access to write to storage and external storage. This permission is used to save the image and audio files to external storage
+The permission gives app access to write to storage and external storage. This permission is used to save the image and audio files to external storage.
